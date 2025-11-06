@@ -1,0 +1,33 @@
+pandas
+numpy
+pdfplumber
+tabula-py
+openpyxl
+boto3
+pdfminer
+scikit-learn
+joblib
+streamlit
+
+# Core LangChain packages
+langchain
+langchain-core
+langchain-community
+langchain-openai
+
+# # OpenAI client and tokenizer
+openai
+tiktoken
+
+# PostgreSQL support
+psycopg2-binary
+
+# SQLAlchemy (used by langchain_community.utilities.SQLDatabase)
+SQLAlchemy
+
+# Environment variable management
+python-dotenv
+
+faker
+crewai
+crewai-tools
