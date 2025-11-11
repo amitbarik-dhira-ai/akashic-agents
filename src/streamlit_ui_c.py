@@ -6,7 +6,7 @@ sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
 import streamlit as st
 import pandas as pd
 from typing import List, Dict
-from dedup_agent_crew import run_dedup_agent
+from dedup_agent_crew_azure import run_dedup_agent
 
 # ---------- Helpers ----------
 def normalize_column_name(c: str) -> str:

@@ -8,6 +8,7 @@ pdfminer
 scikit-learn
 joblib
 streamlit
+pysqlite3-binary
 
 # Core LangChain packages
 langchain
